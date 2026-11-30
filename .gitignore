@@ -26,3 +26,8 @@ _tmp_*
 .ghtoken
 gh_device_login.py
 gh_setup_repo.py
+
+# 密钥与登录脚本一律不进 git
+.ghtoken*
+.ghcode
+gh_*.py
