@@ -1,0 +1,22 @@
+# 忽略数据、密钥、缓存与旧版本堆积
+.env
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 数据不进 git（走 Syncthing / 网盘，见 docs/DATASET.md）
+data/
+replays*/
+datasets/
+*.json.gz
+*.npz
+*.zip
+
+# 旧版本 bot 与临时产物
+work/_*/
+_tmp*
+_tmp_*
+*.png
+*.gif
+!docs/assets/**

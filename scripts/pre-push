@@ -1,0 +1,4 @@
+#!/bin/sh
+# push 前自动跑回归，不过就不许推
+echo "[pre-push] 跑回归 ..."
+python scripts/regress.py || { echo "[pre-push] 回归失败，禁止推送"; exit 1; }

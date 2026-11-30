@@ -1,0 +1,11 @@
+# 目录即所有权：PR 改到别人目录时自动请求对应 owner review
+# 把 USERNAME 换成三个人的 GitHub 用户名
+
+/bot/core/           @USERNAME_C
+/bot/infra/          @USERNAME_C
+/scripts/            @USERNAME_C
+
+/bot/human/          @USERNAME_A
+/bot/pvp/            @USERNAME_B
+
+/docs/               @USERNAME_A @USERNAME_B @USERNAME_C
