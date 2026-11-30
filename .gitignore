@@ -20,3 +20,9 @@ _tmp_*
 *.png
 *.gif
 !docs/assets/**
+
+# GitHub 登录产物
+.ghcode
+.ghtoken
+gh_device_login.py
+gh_setup_repo.py
