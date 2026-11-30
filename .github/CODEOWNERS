@@ -1,11 +1,12 @@
 # 目录即所有权：PR 改到别人目录时自动请求对应 owner review
-# 把 USERNAME 换成三个人的 GitHub 用户名
+# C 线（基建）= rqxzzzy ｜ A 线（人机）= ab0ve666 ｜ B 线（天梯）= LiuYuhan2007
 
-/bot/core/           @USERNAME_C
-/bot/infra/          @USERNAME_C
-/scripts/            @USERNAME_C
+/bot/core/           @rqxzzzy
+/bot/infra/          @rqxzzzy
+/scripts/            @rqxzzzy
 
-/bot/human/          @USERNAME_A
-/bot/pvp/            @USERNAME_B
+/bot/human/          @ab0ve666
+/bot/pvp/            @LiuYuhan2007
 
-/docs/               @USERNAME_A @USERNAME_B @USERNAME_C
+/docs/               @rqxzzzy @ab0ve666 @LiuYuhan2007
+/.github/            @rqxzzzy
